@@ -115,6 +115,7 @@ Explored Anti-Money Laundering (AML), sanctions compliance, regulatory requireme
 - 📧 Email: [harshinib1507@gmail.com](mailto:harshinib1507@gmail.com)
 - 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/harshini-boopathi)
 - 🌐 Portfolio: [Visit My Website](https://harshini-boopathi-portfolio-1.base44.app/)
+- 💻 GitHub: [Harshini Boopathi Portfolio](https://harshiniboopathi21.github.io/Harshini-Boopathi-Portfolio/)
 - 💻 GitHub: [HarshiniBoopathi21](https://github.com/HarshiniBoopathi21)
 
 ---
