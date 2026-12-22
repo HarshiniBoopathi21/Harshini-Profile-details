@@ -24,9 +24,7 @@
 - Investment Banking Operations
 - Capital Markets & Trade Life Cycle
 - Securities Processing & Trade Settlement
-- Financial Analysis & Financial Modelling
-- Financial Planning, Budgeting & Forecasting
-- Business Valuation & Variance Analysis
+- Financial Analysis
 - Financial Accounting & Reporting
 - Reconciliation & Risk Management
 - KYC & AML Compliance
