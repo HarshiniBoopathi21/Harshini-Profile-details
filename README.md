@@ -57,8 +57,8 @@
 
 Analysed corporate financial data and developed interactive dashboards to evaluate profitability, liquidity, efficiency and solvency ratios.
 
-- [View Findings & Conclusions](YOUR_PDF_LINK)
-- [View Complete Project Report](YOUR_PDF_LINK)
+- [View Findings & Conclusions](https://github.com/HarshiniBoopathi21/Harshini-Boopathi-/blob/main/Financial%20Health%20Report%20Summary.pdf)
+- [View Complete Project Report](https://github.com/HarshiniBoopathi21/Harshini-Boopathi-/blob/main/Financial%20Health%20Full%20Report.pdf)
 
 ### 2. Behavioural Biases Affecting Investment Decision-Making Among Individual Investors
 
