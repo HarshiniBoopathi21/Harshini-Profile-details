@@ -64,8 +64,8 @@ Analysed corporate financial data and developed interactive dashboards to evalua
 
 Conducted questionnaire-based research and analysed overconfidence, herding and loss aversion using JASP to understand their influence on investment decisions.
 
-- [View Findings & Conclusions](YOUR_PDF_LINK)
-- [View Complete Project Report](YOUR_PDF_LINK)
+- [View Findings & Conclusions](https://github.com/HarshiniBoopathi21/Harshini-Boopathi-/blob/main/Behavioural%20Biases%20Report%20Summary.pdf)
+- [View Complete Project Report](https://github.com/HarshiniBoopathi21/Harshini-Boopathi-/blob/main/Behavioural%20Biases%20Full%20report.pdf)
 
 ### 3. Customer's Preference Towards Derivatives Trading – Futures & Options
 
