@@ -38,12 +38,16 @@
 ### Finance & Data Visualisation Intern – Euphoric Thought Technologies
 *June 2025 – July 2025 | Bengaluru*
 
+[View Internship Certificate](<https://github.com/HarshiniBoopathi21/Harshini-Boopathi-Portfolio/blob/main/assets/internships/Euphoric-Thought-Technologies.pdf>)
+
 - Gained exposure to finance-related activities, financial data analysis and data visualisation tools.
 - Learned Power BI features and practised data visualisation techniques.
 - Strengthened analytical skills and understanding of financial reporting.
 
 ### Finance Intern – Grand Food Makers
 *May 2023 | Perundurai*
+
+[View Internship Certificate](<https://github.com/HarshiniBoopathi21/Harshini-Boopathi-Portfolio/blob/main/assets/internships/Grand-Food-Makers.pdf>)
 
 - Gained exposure to routine accounting activities, Accounts Payable and financial operations.
 - Assisted in recording financial transactions and maintaining financial data.
@@ -88,10 +92,10 @@ Explored Anti-Money Laundering (AML), sanctions compliance, regulatory requireme
 
 ## 📜 Certifications & Learning
 
-- Data Analytics Job Simulation – Deloitte (January 2026)
-- Tableau for Finance – Udemy (November 2025)
-- Financial Literacy – Kona Kona Shiksha – NISM (October 2025)
-- Power BI Business Intelligence – Udemy (August 2025)
+- [Data Analytics Job Simulation – Deloitte (January 2026)](<https://github.com/HarshiniBoopathi21/Harshini-Boopathi-Portfolio/blob/main/assets/certificates/Deloitte-Certificate.pdf>)
+- [Tableau for Finance – Udemy (November 2025)](<https://github.com/HarshiniBoopathi21/Harshini-Boopathi-Portfolio/blob/main/assets/certificates/Tableau-for-Finance.pdf>)
+- [Financial Literacy – Kona Kona Shiksha – NISM (October 2025)](<https://github.com/HarshiniBoopathi21/Harshini-Boopathi-Portfolio/blob/main/assets/certificates/NISM-Financial-Literacy.pdf>)
+- [Power BI Business Intelligence – Udemy (August 2025)](<https://github.com/HarshiniBoopathi21/Harshini-Boopathi-Portfolio/blob/main/assets/certificates/PowerBI-Business-Intelligence.pdf>)
 
 ## 🏆 Awards & Achievements
 
@@ -109,7 +113,7 @@ Explored Anti-Money Laundering (AML), sanctions compliance, regulatory requireme
 ## 🤝 Let's Connect
 
 - 📧 Email: [harshinib1507@gmail.com](mailto:harshinib1507@gmail.com)
-- 💼 LinkedIn:[Connect with me](www.linkedin.com/in/harshini-boopathi)
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/harshini-boopathi)
 - 🌐 Portfolio: [Visit My Website](https://harshini-boopathi-portfolio-1.base44.app/)
 - 💻 GitHub: [HarshiniBoopathi21](https://github.com/HarshiniBoopathi21)
 
