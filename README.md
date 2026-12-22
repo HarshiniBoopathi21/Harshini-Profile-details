@@ -78,8 +78,8 @@ Researched investor awareness and preferences towards Futures and Options, analy
 
 Explored Anti-Money Laundering (AML), sanctions compliance, regulatory requirements and compliance challenges in the banking industry.
 
-- [View Case Study Summary](YOUR_PDF_LINK)
-- [View Case Study Presentation] 
+- [View Case Study Summary](https://github.com/HarshiniBoopathi21/Harshini-Boopathi-/blob/main/Societe-Generale-AML-Case-Study.pdf)
+- [View Case Study Presentation](https://github.com/HarshiniBoopathi21/Harshini-Boopathi-/blob/main/Soci%C3%A9t%C3%A9%20G%C3%A9n%C3%A9rale%20presentation.pdf) 
 
 ## 🎓 Education & Professional Programs
 
@@ -111,8 +111,8 @@ Explored Anti-Money Laundering (AML), sanctions compliance, regulatory requireme
 ## 🤝 Let's Connect
 
 - 📧 Email: [harshinib1507@gmail.com](mailto:harshinib1507@gmail.com)
-- 💼 LinkedIn: [Connect with Me](YOUR_LINKEDIN_URL)
-- 🌐 Portfolio: [Visit My Website](YOUR_PORTFOLIO_URL)
+- 💼 LinkedIn: [Connect with Me]{www.linkedin.com/in/harshini-boopathi}
+- 🌐 Portfolio: [Visit My Website](https://harshini-boopathi-portfolio-1.base44.app/)
 - 💻 GitHub: [HarshiniBoopathi21](https://github.com/HarshiniBoopathi21)
 
 ---
