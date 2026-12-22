@@ -71,14 +71,15 @@ Conducted questionnaire-based research and analysed overconfidence, herding and 
 
 Researched investor awareness and preferences towards Futures and Options, analysing trading behaviour, risk awareness and risk mitigation strategies.
 
-- [View Findings & Conclusions](YOUR_PDF_LINK)
-- [View Complete Project Report](YOUR_PDF_LINK)
+- [View Findings & Conclusions](https://github.com/HarshiniBoopathi21/Harshini-Boopathi-/blob/main/Derivatives%20Trading%20Report%20Summary.pdf)
+- [View Complete Project Report](https://github.com/HarshiniBoopathi21/Harshini-Boopathi-/blob/main/Derivatives%20Trading%20Full%20Report.pdf)
 
 ### 4. Société Générale – U.S. Sanctions & AML Compliance Case Study
 
 Explored Anti-Money Laundering (AML), sanctions compliance, regulatory requirements and compliance challenges in the banking industry.
 
-- [View Case Study](YOUR_PDF_LINK)
+- [View Case Study Summary](YOUR_PDF_LINK)
+- [View Case Study Presentation] 
 
 ## 🎓 Education & Professional Programs
 
