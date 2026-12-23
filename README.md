@@ -38,8 +38,6 @@
 ### Finance & Data Visualisation Intern – Euphoric Thought Technologies
 *June 2025 – July 2025 | Bengaluru*
 
-[View Internship Certificate](<https://github.com/HarshiniBoopathi21/Harshini-Boopathi-Portfolio/blob/main/assets/internships/Euphoric-Thought-Technologies.pdf>)
-
 - Gained exposure to finance-related activities, financial data analysis and data visualisation tools.
 - Learned Power BI features and practised data visualisation techniques.
 - Strengthened analytical skills and understanding of financial reporting.
