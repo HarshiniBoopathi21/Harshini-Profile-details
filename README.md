@@ -46,9 +46,6 @@
 
 ### Finance Intern – Grand Food Makers
 *May 2023 | Perundurai*
-
-[View Internship Certificate](<https://github.com/HarshiniBoopathi21/Harshini-Boopathi-Portfolio/blob/main/assets/internships/Grand-Food-Makers.pdf>)
-
 - Gained exposure to routine accounting activities, Accounts Payable and financial operations.
 - Assisted in recording financial transactions and maintaining financial data.
 - Developed practical accounting knowledge and documentation skills.
@@ -59,29 +56,19 @@
 
 Analysed corporate financial data and developed interactive dashboards to evaluate profitability, liquidity, efficiency and solvency ratios.
 
-- [View Findings & Conclusions](https://github.com/HarshiniBoopathi21/Harshini-Boopathi-/blob/main/Financial%20Health%20Report%20Summary.pdf)
-- [View Complete Project Report](https://github.com/HarshiniBoopathi21/Harshini-Boopathi-/blob/main/Financial%20Health%20Full%20Report.pdf)
-
 ### 2. Behavioural Biases Affecting Investment Decision-Making Among Individual Investors
 
 Conducted questionnaire-based research and analysed overconfidence, herding and loss aversion using JASP to understand their influence on investment decisions.
-
-- [View Findings & Conclusions](https://github.com/HarshiniBoopathi21/Harshini-Boopathi-/blob/main/Behavioural%20Biases%20Report%20Summary.pdf)
-- [View Complete Project Report](https://github.com/HarshiniBoopathi21/Harshini-Boopathi-/blob/main/Behavioural%20Biases%20Full%20report.pdf)
 
 ### 3. Customer's Preference Towards Derivatives Trading – Futures & Options
 
 Researched investor awareness and preferences towards Futures and Options, analysing trading behaviour, risk awareness and risk mitigation strategies.
 
-- [View Findings & Conclusions](https://github.com/HarshiniBoopathi21/Harshini-Boopathi-/blob/main/Derivatives%20Trading%20Report%20Summary.pdf)
-- [View Complete Project Report](https://github.com/HarshiniBoopathi21/Harshini-Boopathi-/blob/main/Derivatives%20Trading%20Full%20Report.pdf)
 
 ### 4. Société Générale – U.S. Sanctions & AML Compliance Case Study
 
 Explored Anti-Money Laundering (AML), sanctions compliance, regulatory requirements and compliance challenges in the banking industry.
 
-- [View Case Study Summary](https://github.com/HarshiniBoopathi21/Harshini-Boopathi-/blob/main/Societe-Generale-AML-Case-Study.pdf)
-- [View Case Study Presentation](https://github.com/HarshiniBoopathi21/Harshini-Boopathi-/blob/main/Soci%C3%A9t%C3%A9%20G%C3%A9n%C3%A9rale%20presentation.pdf) 
 
 ## 🎓 Education & Professional Programs
 
